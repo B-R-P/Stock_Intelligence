@@ -1,0 +1,21 @@
+{
+   "version": 2,
+   "name": "stock-analyst",
+   "builds": [
+      { "src": "Networking/index.js", "use": "@vercel/node" },
+      { "src": "Logic/cron.js", "use": "@vercel/node" }      
+   ],
+    "routes": [
+      { "src": "/Logic/cron", "dest": "/Logic/cron.js" },
+      { "src": "/(.*)", "dest": "/Networking/index.js" }
+    ],
+    "installCommand": "npm install",
+    "buildCommand": "npm build && tsc",
+    "devCommand": "npm start",
+   "crons": [
+     {
+       "path": "/Logic/cron",
+       "schedule": "25 11 * * *"
+     }
+   ]
+ }

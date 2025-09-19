@@ -1,0 +1,18 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",
+    "module": "ESNext",
+    "strict": true,
+    "inlineSourceMap": true,
+    "jsx": "react",
+    "jsxFactory": "Html.createElement",
+    "jsxFragmentFactory": "Html.Fragment",
+    "plugins": [{ "name": "@kitajs/ts-html-plugin" }],
+    "esModuleInterop": true,
+    "moduleResolution": "node", /* Specify node module resolution */
+    "skipLibCheck": true,
+    "baseUrl": ".", /* Use the current directory as the base directory */
+    "declaration": true,
+  },
+  "exclude": ["node_modules"] 
+}
